@@ -30,12 +30,6 @@ The open system interconnection (OSI) model also defines a logical network and e
 
 # The OSI reference model
 
-In the OSI model, each layer rules on the next lower layer to perform primitive functions. 
-
-every level should able to provide service to the next higher layer.
-
-# The OSI reference model
-
 The OSI model is new considered the primary architectural model for inter computer communication. 
 
 Thee OSI model describes how information or data makes its way from application Programmes such as spreadsheets through a network medium such as wire to another application Programmes located on another network.
