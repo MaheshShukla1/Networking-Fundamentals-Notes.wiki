@@ -47,8 +47,11 @@ Understanding binary math is essential for mastering subnetting calculations. Bi
 IPv6 Addressing: Structure and Address Types
 IPv6 addresses are 128 bits long and are represented as eight groups of four hexadecimal digits separated by colons (:). Here's an example: 2001:0db8:8593:0000:0000:8a2e:0370:7334. Each hexadecimal digit represents four binary bits. Understanding how to convert between binary and hexadecimal notation is helpful when working with IPv6 addresses.
 Types of IPv6 Addresses:
-Unicast Addresses (Continued):
+
+## Unicast Addresses (Continued):
+
 Unique Local Addresses (ULA): Similar to private addresses in IPv4, ULAs are not routable on the public internet but can be used for internal addressing within a larger organization.
+
 Site-Local Addresses: Used for communication within a specific site or organization, similar to link-local addresses but with a larger scope.
 
 
