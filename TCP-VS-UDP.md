@@ -1,4 +1,5 @@
-TCP vs UDP:- Chosing your internet protocol route.
+# TCP vs UDP:- Chosing your internet protocol route.
+![tcp_udp](https://github.com/MaheshShukla1/Networking-Fundamentals-Notes/assets/95337825/aa6604f7-3fc6-4303-834d-a85b91f1688c)
 
 Introduction to TCP and UDP:- Tcp(Transmission control protocol) and UDP(User Datagram protocol are like different route in a trip where tcp is reliable
 but slower, and UDP is fast but less concerned about realiability.
@@ -22,6 +23,8 @@ but slower, and UDP is fast but less concerned about realiability.
 * TCP/UDP Ports:- direction data to the right destination.
 
 ## Introduction to ports
+* ![ports](https://github.com/MaheshShukla1/Networking-Fundamentals-Notes/assets/95337825/9fbb7516-0a16-496f-b9e1-46052f955617)
+
 * Ports:- Ports are like doors on network devices that specify, which application is sending or receiving data.
 * Port number ranges
 ** Well-known ports(0-1023):- Associated with common protocols like HTTP(port 80) and FTP (port 21), managed by IANA.
@@ -55,6 +58,8 @@ but slower, and UDP is fast but less concerned about realiability.
 * EIGRP(Enhance interior Gateway Routing protocol):- Property to Cisco it forms relationships with neighbouring routers for efficient routing.
 
 ### Static Vs Dynamic routing
+![static_dynamic](https://github.com/MaheshShukla1/Networking-Fundamentals-Notes/assets/95337825/afa1718b-986c-4de5-87bd-80ff599fc80b)
+
 * Static routing:- Manually configure routes suitable for small networks but less adaptable to changes.
 * Dynamic routing:- Automatically updates routers based on network changes, suitable for large, dynamic networks.
 
@@ -71,11 +76,13 @@ but slower, and UDP is fast but less concerned about realiability.
 * What is wireless network:- A wireless network is a type of computer that uses wireless connections, such as radio waves or infrared signals, to link different devices (nodes) together without the need for physical cables.
 
 ### Types of wireless networks
+![types_wireless](https://github.com/MaheshShukla1/Networking-Fundamentals-Notes/assets/95337825/62aac4f1-96e6-462f-a251-5a9134149646)
+
 * Wifi:- Uses IEFE standards like 802.11a/big/n/ac
 * Bluetooth:- enables short range wireless communicate between devices like smartphones laptops, and peripherals.
 * Cellular networks:- provided by tellecommunication companies(e.g 4G/5G) for mobile internet access.
 * NFC(near field communication):- Allows connectless data transfer between devices in close proximity.
-* Satellite networks:- Transmit data via sattelites, suitable for remote areas lacking terrestial internet infrastructure.
+* Satellite networks:- Transmit data via sattelites, suitable  for remote areas lacking terrestial internet infrastructure.
 
 ### Components of a wireless network
 * Wireless Devices:- smartphones, laptops, tablets etc, with built-in wireless adapters.
@@ -88,6 +95,8 @@ but slower, and UDP is fast but less concerned about realiability.
 * devices send and receive data wirelessly using radio signals.
 * data is transmitted to the router(access points) decoded, and sent to the internet through wired connections.
 * The router Faciliates bidirectional communication between devices and the internet.
+### Advantages and Disadvantages Diagram
+![adavantages_and_disadvanges](https://github.com/MaheshShukla1/Networking-Fundamentals-Notes/assets/95337825/c4a0da0c-2555-4980-926e-559d1697321e)
 
 ### Advantages of wireless network
 * Mobility:- User can move freely within network coverage.
@@ -95,14 +104,17 @@ but slower, and UDP is fast but less concerned about realiability.
 * Scalability:- Adding devices to the network is simple.
 
 ### Disadvantages of wireless networks
-* Interference:- Other devices, obstructions, and environment factors and discrupt signals.
-* Security:- wireless networks are more vulerable to hacking compared to wired networks.
+* Interference:- Other devices, obstructions, and environment factors and disrupt signals.
+* Security:- wireless networks are more vulnerable to hacking compared to wired networks.
 * Speed and capacity:- Generally slower and less capable and wired networks, especially with multiple connect devices.
 
 ### The future of wireless Networks
 * Wifi 6 (802.11 ax):- Designed for banding high device density and providing faster, more response in crowded environment.
 * 5g:- promises significantly faster cellular network speeds and low latency, enabling advanced applications like autonomous vehicles and remote surgeries.
 * Beyond 5g:- Concepts like 6G are exploring even faster speeds, AI Integration and broader coverage, including vice Leo Sattelites.
+
+#### Notes:- Wireless network have transformed how we connect and interact with technology, offering flexibility, Mobility and opportunities for innovation, As technology continues to advance understanding the fundamentals and staying updated with new development is key to leveraging wireless network effectively and securely.
+
 
 
 
